@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="Samrawit Kebede — Full-Stack Software Developer, UI/UX Designer, Graphic Designer & Video Editor. Building modern digital experiences in Ethiopia.">
+    <meta name="keywords" content="Samrawit Kebede, Full-Stack Developer, React, Node.js, Ethiopia, Web Developer">
+    <meta name="author" content="Samrawit Kebede">
+    <title>Samrawit Kebede | Full-Stack Software Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css">
+</head>
+<body>
+    <canvas id="particles-canvas" aria-hidden="true"></canvas>
+
+    <div class="container">
+        <video class="back-vid" autoplay loop muted src="videos/galaxy.mp4" aria-hidden="true"></video>
+        <div class="back-vid-overlay" aria-hidden="true"></div>
+
+        <header data-aos="fade-down" data-aos-duration="2000">
+            <div class="left">
+                <img src="simg/photo_2026-04-30_00-57-13.jpg" alt="Samrawit Kebede">
+                <h2><span class="name-accent">Samrawit</span></h2>
+            </div>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#documents">Documents</a></li>
+            </ul>
+            <div class="box-icons">
+                <p><a href="https://www.youtube.com/@Samri-Tech" target="_blank" rel="noopener noreferrer" aria-label="Visit YouTube channel" title="Visit YouTube channel"><i class='bx bxl-youtube'></i></a></p>
+                <p><a href="https://www.linkedin.com/in/samrawit-kebede-662401277" target="_blank" rel="noopener noreferrer" aria-label="Visit LinkedIn profile" title="Visit LinkedIn profile"><i class='bx bxl-linkedin-square'></i></a></p>
+                <p><a href="mailto:samrawitkebedesamrawit@gmail.com" aria-label="Send email" title="Send email"><i class='bx bx-envelope'></i></a></p>
+            </div>
+            <div class="menu-icon"><i class='bx bx-menu'></i></div>
+        </header>
+
+        <aside class="sidebar">
+            <div class="close-icon"><i class='bx bx-x'></i></div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#project-videos">Project Demos</a></li>
+                <li><a href="#graphics">Graphics</a></li>
+                <li><a href="#cv">CV</a></li>
+                <li><a href="#documents">Documents</a></li>
+                <li><a href="#ai-assistant">Samri AI</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="social-sidebar">
+                <a href="https://www.youtube.com/@Samri-Tech" target="_blank" rel="noopener noreferrer" aria-label="Visit YouTube channel" title="Visit YouTube channel"><i class='bx bxl-youtube'></i></a>
+                <a href="https://www.linkedin.com/in/samrawit-kebede-662401277" target="_blank" rel="noopener noreferrer" aria-label="Visit LinkedIn profile" title="Visit LinkedIn profile"><i class='bx bxl-linkedin-square'></i></a>
+                <a href="mailto:samrawitkebedesamrawit@gmail.com" aria-label="Send email" title="Send email"><i class='bx bx-envelope'></i></a>
+            </div>
+        </aside>
+
+        <div class="blackhole-box" data-aos="fade-down" data-aos-duration="2000">
+            <video autoplay loop muted src="videos/blackhole.mp4"></video>
+        </div>
+
+        <!-- HERO -->
+        <section class="hero" id="home">
+            <div class="hero-grid">
+                <div class="hero-info-panel" data-aos="fade-right" data-aos-duration="1000">
+                    <div class="hero-info">
+                        <div class="hero-info-title">
+                            <i class='bx bxl-sketch'></i>
+                            Full-Stack Software Developer
+                        </div>
+                        <h1>SAMRAWIT <span class="gradient">KEBEDE</span></h1>
+                        <div class="hero-roles">
+                            <span>Web Application Developer</span>
+                            <span>UI/UX Designer</span>
+                            <span>Graphic Designer</span>
+                        </div>
+                        <p class="hero-desc">I am a highly motivated and creative Full-Stack Software Developer passionate about building modern digital experiences. I specialize in scalable web applications, AI-powered systems, and user-centered solutions.</p>
+                        <div class="hero-btns">
+                            <a href="#cv" class="hero-btn"><i class='bx bx-download'></i> Download CV</a>
+                            <a href="#projects" class="hero-btn"><i class='bx bx-folder-open'></i> View Projects</a>
+                            <a href="#contact" class="hero-btn"><i class='bx bx-send'></i> Contact Me</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="skills-video-box" data-aos="fade-left" data-aos-duration="1200">
+                    <div class="hero-video-frame">
+                        <video class="skills-video" autoplay loop muted src="videos/hero-video.mp4"></video>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-stats-bar" data-aos="fade-up">
+                <div class="stat-box"><span class="stat-num" data-target="15">0<span class="stat-lbl">Projects Completed</span></div>
+                <div class="stat-box"><span class="stat-num" data-target="5">0span class="stat-lbl">Happy Clients</span></div>
+                <div class="stat-box"><span class="stat-num" data-target="4">0</span><span class="stat-lbl">Years Learning</span></div>
+                <div class="stat-box"><span class="stat-num" data-target="15">0</span><span class="stat-lbl">Technologies Used</span></div>
+            </div>
+            <a href="#about" class="scroll-down" aria-label="Scroll down"></a>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="info-section about-full page-section" id="about">
+            <h1 class="section-title autoDisplay">About <span class="gradient">Me</span></h1>
+
+            <div class="about-intro glass-panel" data-aos="fade-up">
+                <div class="about-photo-showcase">
+                    <div class="about-photo-frame">
+                        <img src="simg/photo_2026-04-30_00-57-13.jpg" alt="Samrawit Kebede — Full portrait" loading="lazy">
+                    </div>
+                    <p class="about-photo-caption">Samrawit Kebede — Full-Stack Software Developer</p>
+                </div>
+                <div class="about-text">
+                    <h2>Hello, I'm <span class="gradient">Samrawit Kebede</span></h2>
+                    <p>I am a Computer Science graduate from the University of Gondar. Throughout my academic journey and professional experience, I have worked on numerous software projects, government-related systems, business platforms, and custom solutions for clients.</p>
+                    <p>I am highly motivated, creative, adaptable, and passionate about continuous learning. I possess excellent communication skills, teamwork abilities, problem-solving capabilities, and strong technical expertise.</p>
+                    <p>In addition to technology, I actively participate in charitable and community-support initiatives including <strong>Addis Hiwot Charity Organization</strong>. I believe technology should create positive social impact while solving real-world challenges.</p>
+                    <div class="expertise-list">
+                        <span>Full-Stack Development</span><span>Frontend Development</span><span>Backend Development</span>
+                        <span>Database Design</span><span>API Development</span><span>AI Integration</span>
+                        <span>Responsive Design</span><span>UI/UX Design</span><span>Graphic Design</span><span>Video Editing</span>
+                    </div>
+                </div>
+            </div>
+            <div class="info-cards">
+                <div class="card" data-aos="fade-up">
+                    <h1>Education</h1>
+                    <p>BSc Computer Science — University of Gondar. Strong foundation in software engineering, algorithms, and system design.</p>
+                    <img src="images/grid2.png" alt="Education">
+                </div>
+                <div class="card" data-aos="fade-up" data-aos-delay="100">
+                    <h1>Tech Stack</h1>
+                    <p>HTML, CSS, JavaScript, React, Next.js, Node.js, Tailwind CSS, PHP, SQL — plus Canva, Adobe, and CapCut for creative work.</p>
+                    <img src="images/grid1.png" alt="Tech Stack">
+                </div>
+                <div class="card" data-aos="fade-up" data-aos-delay="200">
+                    <h1>Remote &amp; Flexible</h1>
+                    <p>Based in Ethiopia, open to remote work worldwide. Flexible with time zones and global collaborations.</p>
+                    <video src="videos/glob.mp4" autoplay loop muted></video>
+                    <button onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})"><i class='bx bx-send'></i> Contact Me</button>
+                </div>
+                <div class="card" data-aos="fade-up" data-aos-delay="300">
+                    <h1>Community Impact</h1>
+                    <p>Active member of Addis Hiwot Charity Organization — using technology to create positive social impact.</p>
+                    <img src="images/grid4.png" alt="Community">
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES -->
+        <section class="services-section page-section" id="services">
+            <h1 class="section-title autoDisplay">My <span class="gradient">Services</span></h1>
+            <p class="section-sub">Premium solutions tailored to your needs</p>
+            <div class="services-grid">
+                <article class="service-card glass-panel" data-aos="fade-up">
+                    <i class='bx bx-code-block'></i>
+                    <h3>Full-Stack Web Development</h3>
+                    <p>Modern web applications using the latest technologies including React, Next.js, Node.js, and PHP.</p>
+                </article>
+                <article class="service-card glass-panel" data-aos="fade-up" data-aos-delay="100">
+                    <i class='bx bx-bot'></i>
+                    <h3>AI Integration</h3>
+                    <p>Chatbots, AI Assistants, and Automation Systems that enhance user experience and efficiency.</p>
+                </article>
+                <article class="service-card glass-panel" data-aos="fade-up" data-aos-delay="200">
+                    <i class='bx bx-palette'></i>
+                    <h3>UI/UX Design</h3>
+                    <p>Modern interfaces and user experience optimization for web and mobile platforms.</p>
+                </article>
+                <article class="service-card glass-panel" data-aos="fade-up" data-aos-delay="300">
+                    <i class='bx bx-data'></i>
+                    <h3>Database Design</h3>
+                    <p>Robust database architecture with MySQL, PostgreSQL, and MongoDB.</p>
+                </article>
+                <article class="service-card glass-panel" data-aos="fade-up" data-aos-delay="400">
+                    <i class='bx bx-brush'></i>
+                    <h3>Graphic Design</h3>
+                    <p>Branding, social media graphics, and marketing materials using Canva and Adobe.</p>
+                </article>
+                <article class="service-card glass-panel" data-aos="fade-up" data-aos-delay="500">
+                    <i class='bx bx-movie-play'></i>
+                    <h3>Video Editing</h3>
+                    <p>Professional editing, motion graphics, and promotional videos with CapCut and Adobe.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section class="my-project page-section" id="projects">
+            <h1 class="section-title autoDisplay">Featured <span class="gradient">Web Projects</span></h1>
+            <p class="section-sub">Interactive demos, platforms &amp; digital products I built</p>
+            <div class="project-filters" data-aos="fade-up">
+                <input type="search" id="project-search" placeholder="Search projects..." aria-label="Search projects">
+                <div class="filter-btns">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="web">Web Apps</button>
+                    <button class="filter-btn" data-filter="government">Government</button>
+                    <button class="filter-btn" data-filter="business">Business</button>
+                    <button class="filter-btn" data-filter="ai">AI</button>
+                    <button class="filter-btn" data-filter="design">Design</button>
+                </div>
+            </div>
+
+            <div class="projects-showcase">
+                <article class="project-card showcase-card glass-panel" data-category="web" data-aos="fade-up">
+                    <div class="project-vidbox">
+                        <video loop muted playsinline autoplay controls class="project-video" id="projectVideo1" src="project document/0721.mp4"></video>
+                        <span class="project-tag">Jewlary App</span>
+                    </div>
+                    <div class="project-info">
+                        <h2>Animated <span class="gradient">Jewlary </span> Website</h2>
+                        <p>Interactive  Jewlary platform with dynamic animations, video previews, and immersive UI.</p>
+                        <div class="project-tech"><span>HTML</span><span>CSS</span><span>React</span><span>PHP</span><span>SLQ</span></div>
+                        <button type="button"><i class='bx bx-link-external'></i> Live Demo</button>
+                    </div>
+                </article>
+
+                <article class="project-card showcase-card glass-panel" data-category="web" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-vidbox">
+                        <video loop muted playsinline autoplay controls class="project-video" id="projectVideo2" src="project document/0721(1).mp4"></video>
+                        <span class="project-tag">Portfolio</span>
+                    </div>
+                    <div class="project-info">
+                        <h2>Modern <span class="gradient">women app</span> Website</h2>
+                        <p>Responsive animated women period tracking and group chat app  with glassmorphism, smooth scroll, and  health AI chatbot.</p>
+                        <div class="project-tech"><span>JavaScript</span><span>CSS</span><span>AI</span><span>PHP</span><span>SQL</span></div>
+                        <button type="button"><i class='bx bx-link-external'></i> Live Demo</button>
+                    </div>
+                </article>
+
+                <article class="project-card showcase-card glass-panel" data-category="government" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-vidbox">
+                        <video loop muted playsinline autoplay controls class="project-video" id="projectVideo3" src="project document/0721(2).mp4"></video>
+                        <span class="project-tag">pinterest+insta combo</span>
+                    </div>
+                    <div class="project-info">
+                        <h2>pinterest + <span class="gradient">instagram</span> combo</h2>
+                        <p>Secure database-driven platform for picture sharing , account creating , and  sharing idea.</p>
+                        <div class="project-tech"><span>PHP</span><span>SQL</span><span>Auth</span></div>
+                        <button type="button"><i class='bx bx-link-external'></i> View Demo</button>
+                    </div>
+                </article>
+
+                <article class="project-card showcase-card glass-panel" data-category="business" data-aos="fade-up">
+                    <div class="project-vidbox">
+                        <video loop muted playsinline autoplay controls class="project-video" id="projectVideo4" src="project document/0721(3).mp4"></video>
+                        <span class="project-tag">News website</span>
+                    </div>
+                    <div class="project-info">
+                        <h2>news  <span class="gradient">API integrated </span> Platform</h2>
+                        <p> fatching news based on key word and catagory </p>
+                        <div class="project-tech"><span>Node.js</span><span>React</span><span>API</span></div>
+                        <button type="button"><i class='bx bx-link-external'></i> View Demo</button>
+                    </div>
+                </article>
+
+                <article class="project-card showcase-card glass-panel" data-category="ai" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-vidbox">
+                        <video loop muted playsinline autoplay controls class="project-video" id="projectVideo5" src="project document/0721(4).mp4"></video>
+                        <span class="project-tag">AI</span>
+                    </div>
+                    <div class="project-info">
+                        <h2>Samri <span class="gradient">AI</span> Assistant</h2>
+                        <p>Intelligent chatbot answering questions about skills, projects, and services naturally.</p>
+                        <div class="project-tech"><span>JavaScript</span><span>NLP</span><span>Chatbot</span></div>
+                        <button type="button" onclick="document.getElementById('ai-assistant').scrollIntoView({behavior:'smooth'})"><i class='bx bx-bot'></i> Try Samri AI</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- PROJECT VIDEO SHOWCASE -->
+        <section class="project-video-section page-section" id="project-videos">
+            <h1 class="section-title autoDisplay">Project <span class="gradient">Demos</span></h1>
+            <p class="section-sub">Interactive demos, platforms &amp; digital products I built</p>
+            <div class="video-showcase-grid">
+                <div class="video-showcase-card glass-panel" data-aos="fade-up">
+                    <div class="video-showcase-wrap">
+                        <video loop muted playsinline autoplay controls src="project document/0721.mp4"></video>
+                    </div>
+                    <div class="video-showcase-info">
+                        <h3>Animated <span class="gradient">Jewlary</span> Website</h3>
+                        <p>Interactive  Jewlary platform with dynamic animations, video previews, and immersive UI.</p>
+                        <div class="project-tech"><span>HTML</span><span>CSS</span><span>React</span></div>
+                    </div>
+                </div>
+                <div class="video-showcase-card glass-panel" data-aos="fade-up" data-aos-delay="100">
+                    <div class="video-showcase-wrap">
+                        <video loop muted playsinline autoplay controls src="project document/0721(1).mp4"></video>
+                    </div>
+                    <div class="video-showcase-info">
+                        <h3>Modern <span class="gradient">women app</span> Website</h3>
+                        <p>Responsive animated women period tracking and group chat app  with glassmorphism, smooth scroll, and  health AI chatbot.</p>
+                        <div class="project-tech"><span>JavaScript</span><span>CSS</span><span>AI</span></div>
+                    </div>
+                </div>
+                <div class="video-showcase-card glass-panel" data-aos="fade-up" data-aos-delay="200">
+                    <div class="video-showcase-wrap">
+                        <video loop muted playsinline autoplay controls src="project document/0721(2).mp4"></video>
+                    </div>
+                    <div class="video-showcase-info">
+                        <h3>pinterest + <span class="gradient">instagram</span> combo</h3>
+                        <p>Secure database-driven platform for picture sharing , account creating , and  sharing idea.</p>
+                        <div class="project-tech"><span>PHP</span><span>SQL</span><span>Auth</span></div>
+                    </div>
+                </div>
+                <div class="video-showcase-card glass-panel" data-aos="fade-up" data-aos-delay="300">
+                    <div class="video-showcase-wrap">
+                        <video loop muted playsinline autoplay controls src="project document/0721(3).mp4"></video>
+                    </div>
+                    <div class="video-showcase-info">
+                        <h3>news  <span class="gradient">API integrated </span> Platform</h3>
+                        <p> fatching news based on key word and catagory </p>
+                        <div class="project-tech"><span>Node.js</span><span>React</span><span>API</span></div>
+                    </div>
+                </div>
+                <div class="video-showcase-card glass-panel" data-aos="fade-up" data-aos-delay="400">
+                    <div class="video-showcase-wrap">
+                        <video loop muted playsinline autoplay controls src="project document/0721(4).mp4"></video>
+                    </div>
+                    <div class="video-showcase-info">
+                        <h3>Samri <span class="gradient">AI</span> Assistant</h3>
+                        <p>Intelligent chatbot answering questions about skills, projects, and services naturally.</p>
+                        <div class="project-tech"><span>JavaScript</span><span>NLP</span><span>Chatbot</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- GRAPHICS -->
+        <section class="graphics-section page-section" id="graphics">
+            <h1 class="section-title autoDisplay">Graphic <span class="gradient">Design</span></h1>
+            <p class="section-sub">Bold posters, branding, logos &amp; social media creatives — click any design to view full size</p>
+            <div class="design-filters" data-aos="fade-up">
+                <button class="design-filter active" data-design="all">All Work</button>
+                <button class="design-filter" data-design="poster">Posters</button>
+                <button class="design-filter" data-design="brand">Branding</button>
+                <button class="design-filter" data-design="social">Social Media</button>
+            </div>
+            <div class="design-gallery">
+                <button class="design-card design-card--hero glass-panel" data-aos="zoom-in" data-design="poster" data-lightbox="videos/grapimg/photo_1_2026-06-20_10-24-52.jpg" data-caption="Creative Poster Design">
+                    <img src="videos/grapimg/photo_1_2026-06-20_10-24-52.jpg" alt="Creative poster design" loading="lazy">
+                    <div class="design-card-content">
+                        <span class="design-badge">Poster</span>
+                        <h3>Creative Poster</h3>
+                        <p>Eye-catching visual composition</p>
+                        <span class="design-view"><i class='bx bx-expand-alt'></i> View</span>
+                    </div>
+                </button>
+                <button class="design-card design-card--tall glass-panel" data-aos="zoom-in" data-aos-delay="100" data-design="brand" data-lightbox="videos/grapimg/photo_2_2026-06-20_10-24-52.jpg" data-caption="Brand Identity Concept">
+                    <img src="videos/grapimg/photo_2_2026-06-20_10-24-52.jpg" alt="Brand identity concept" loading="lazy">
+                    <div class="design-card-content">
+                        <span class="design-badge">Branding</span>
+                        <h3>Brand Identity</h3>
+                        <p>Logo &amp; visual language</p>
+                        <span class="design-view"><i class='bx bx-expand-alt'></i> View</span>
+                    </div>
+                </button>
+                <button class="design-card glass-panel" data-aos="zoom-in" data-aos-delay="200" data-design="social" data-lightbox="videos/grapimg/photo_3_2026-06-20_10-24-52.jpg" data-caption="Social Media Graphic">
+                    <img src="videos/grapimg/photo_3_2026-06-20_10-24-52.jpg" alt="Social media graphic" loading="lazy">
+                    <div class="design-card-content">
+                        <span class="design-badge">Social</span>
+                        <h3>Social Media</h3>
+                        <p>Engaging feed content</p>
+                        <span class="design-view"><i class='bx bx-expand-alt'></i> View</span>
+                    </div>
+                </button>
+                <button class="design-card design-card--wide glass-panel" data-aos="zoom-in" data-design="poster" data-lightbox="videos/grapimg/photo_4_2026-06-20_10-24-52.jpg" data-caption="Event Promotional Design">
+                    <img src="videos/grapimg/photo_4_2026-06-20_10-24-52.jpg" alt="Event promotional design" loading="lazy">
+                    <div class="design-card-content">
+                        <span class="design-badge">Poster</span>
+                        <h3>Event Promo</h3>
+                        <p>Promotional campaign layout</p>
+                        <span class="design-view"><i class='bx bx-expand-alt'></i> View</span>
+                    </div>
+                </button>
+                <button class="design-card glass-panel" data-aos="zoom-in" data-aos-delay="100" data-design="brand" data-lightbox="videos/grapimg/photo_5_2026-06-20_10-24-52.jpg" data-caption="Marketing Brand Design">
+                    <img src="videos/grapimg/photo_5_2026-06-20_10-24-52.jpg" alt="Marketing brand design" loading="lazy">
+                    <div class="design-card-content">
+                        <span class="design-badge">Branding</span>
+                        <h3>Marketing Kit</h3>
+                        <p>Cohesive brand materials</p>
+                        <span class="design-view"><i class='bx bx-expand-alt'></i> View</span>
+                    </div>
+                </button>
+                <button class="design-card design-card--tall glass-panel" data-aos="zoom-in" data-aos-delay="200" data-design="social" data-lightbox="videos/grapimg/photo_7_2026-06-20_10-24-52.jpg" data-caption="Digital Campaign Visual">
+                    <img src="videos/grapimg/photo_7_2026-06-20_10-24-52.jpg" alt="Digital campaign visual" loading="lazy">
+                    <div class="design-card-content">
+                        <span class="design-badge">Social</span>
+                        <h3>Campaign Visual</h3>
+                        <p>Digital storytelling design</p>
+                        <span class="design-view"><i class='bx bx-expand-alt'></i> View</span>
+                    </div>
+                </button>
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section class="skills-section page-section" id="skills">
+            <h1 class="section-title autoDisplay">My Skills <span class="gradient">💪</span></h1>
+            <div class="skills-box autoDisplay">
+                <img class="skills-image" src="images/digital brain (2).png" alt="Skills">
+                <div class="Designer">
+                    <h1 class="gradient">Designer <i class='bx bx-laptop'></i></h1>
+                    <p>UI/UX Design, graphic design with Canva and Adobe, video editing with CapCut and Adobe. I blend aesthetics with functionality for seamless user experiences.</p>
+                </div>
+                <div class="coder">
+                    <h1 class="gradient">Coder <i class='bx bx-code-block'></i></h1>
+                    <p>HTML, CSS, JavaScript, React, Next.js, Node.js, Tailwind CSS, PHP, and SQL. I build AI integrations, APIs, and database-driven platforms.</p>
+                </div>
+                <div class="slider">
+                    <div class="list">
+                        <div class="item"><img src="images/1.png" alt="HTML"></div>
+                        <div class="item"><img src="images/2.png" alt="CSS"></div>
+                        <div class="item"><img src="images/3.webp" alt="JS"></div>
+                        <div class="item"><img src="images/4.webp" alt="React"></div>
+                        <div class="item"><img src="images/5.png" alt="Node"></div>
+                        <div class="item"><img src="images/6.png" alt="PHP"></div>
+                        <div class="item"><img src="images/7.png" alt="SQL"></div>
+                        <div class="item"><img src="images/8.png" alt="Git"></div>
+                        <div class="item"><img src="images/9.png" alt="Figma"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CV -->
+        <section class="cv-section page-section" id="cv">
+            <h1 class="section-title autoDisplay">My <span class="gradient">Resume</span></h1>
+            <p class="section-sub">View, download, or print my professional CV</p>
+            <div class="cv-wrap">
+                <div class="cv-preview glass-panel" data-aos="fade-right">
+                    <div class="cv-images">
+                        <img src="cvimg/resume-part-1.jpg" alt="Samrawit Kebede CV - Page 1" class="cv-page" loading="lazy" data-page="1">
+                        <img src="cvimg/resume-part-2.jpg" alt="Samrawit Kebede CV - Page 2" class="cv-page" loading="lazy" data-page="2">
+                    </div>
+                </div>
+                <div class="cv-info glass-panel" data-aos="fade-left">
+                    <h2>Samrawit Kebede</h2>
+                    <p class="cv-title">Full-Stack Software Developer</p>
+                    <ul>
+                        <li><i class='bx bx-graduation'></i> BSc Computer Science — University of Gondar</li>
+                        <li><i class='bx bx-code-alt'></i> HTML, CSS, React, Node.js, Next.js, PHP, SQL</li>
+                        <li><i class='bx bx-palette'></i> UI/UX, Graphic Design, Video Editing</li>
+                        <li><i class='bx bx-envelope'></i> samrawitkebedesamrawit@gmail.com</li>
+                    </ul>
+                    <div class="cv-btns">
+                        <a href="cvimg/resume-part-1.jpg" download="Samrawit_Kebede_CV_Page1.jpg" class="hero-btn"><i class='bx bx-download'></i> Download CV (Page 1)</a>
+                        <a href="cvimg/resume-part-2.jpg" download="Samrawit_Kebede_CV_Page2.jpg" class="hero-btn"><i class='bx bx-download'></i> Download CV (Page 2)</a>
+                        <button class="hero-btn" id="print-cv"><i class='bx bx-printer'></i> Print CV</button>
+                        <button class="hero-btn" id="view-cv"><i class='bx bx-fullscreen'></i> View Fullscreen</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DOCUMENTS -->
+        <section class="doc-section page-section" id="documents">
+            <h1 class="section-title autoDisplay">My <span class="gradient">Documents</span></h1>
+            <p class="section-sub">Certificates, awards, and professional documents — click any image to view full size</p>
+            <div class="doc-gallery">
+                <button class="doc-card glass-panel" data-aos="zoom-in" data-doc="document/photo_1_2026-07-17_08-44-39.jpg" data-caption="Document 1">
+                    <img src="document/photo_1_2026-07-17_08-44-39.jpg" alt="Document 1" loading="lazy">
+                    <div class="doc-card-content">
+                        <span class="doc-badge">Document</span>
+                        <h3>Certificate / Award</h3>
+                        <p>Professional documentation</p>
+                        <span class="doc-view"><i class='bx bx-expand-alt'></i> View</span>
+                    </div>
+                </button>
+                <button class="doc-card glass-panel" data-aos="zoom-in" data-aos-delay="100" data-doc="document/photo_2_2026-07-17_08-44-39.jpg" data-caption="Document 2">
+                    <img src="document/photo_2_2026-07-17_08-44-39.jpg" alt="Document 2" loading="lazy">
+                    <div class="doc-card-content">
+                        <span class="doc-badge">Document</span>
+                        <h3>Certificate / Award</h3>
+                        <p>Professional documentation</p>
+                        <span class="doc-view"><i class='bx bx-expand-alt'></i> View</span>
+                    </div>
+                </button>
+                <button class="doc-card glass-panel" data-aos="zoom-in" data-aos-delay="200" data-doc="document/photo_3_2026-07-17_08-44-39.jpg" data-caption="Document 3">
+                    <img src="document/photo_3_2026-07-17_08-44-39.jpg" alt="Document 3" loading="lazy">
+                    <div class="doc-card-content">
+                        <span class="doc-badge">Document</span>
+                        <h3>Certificate / Award</h3>
+                        <p>Professional documentation</p>
+                        <span class="doc-view"><i class='bx bx-expand-alt'></i> View</span>
+                    </div>
+                </button>
+                <button class="doc-card glass-panel" data-aos="zoom-in" data-aos-delay="300" data-doc="document/photo_4_2026-07-17_08-44-39.jpg" data-caption="Document 4">
+                    <img src="document/photo_4_2026-07-17_08-44-39.jpg" alt="Document 4" loading="lazy">
+                    <div class="doc-card-content">
+                        <span class="doc-badge">Document</span>
+                        <h3>Certificate / Award</h3>
+                        <p>Professional documentation</p>
+                        <span class="doc-view"><i class='bx bx-expand-alt'></i> View</span>
+                    </div>
+                </button>
+                <button class="doc-card glass-panel" data-aos="zoom-in" data-aos-delay="400" data-doc="document/photo_5_2026-07-17_08-44-39.jpg" data-caption="Document 5">
+                    <img src="document/photo_5_2026-07-17_08-44-39.jpg" alt="Document 5" loading="lazy">
+                    <div class="doc-card-content">
+                        <span class="doc-badge">Document</span>
+                        <h3>Certificate / Award</h3>
+                        <p>Professional documentation</p>
+                        <span class="doc-view"><i class='bx bx-expand-alt'></i> View</span>
+                    </div>
+                </button>
+                <button class="doc-card glass-panel" data-aos="zoom-in" data-aos-delay="500" data-doc="document/photo_6_2026-07-17_08-44-39.jpg" data-caption="Document 6">
+                    <img src="document/photo_6_2026-07-17_08-44-39.jpg" alt="Document 6" loading="lazy">
+                    <div class="doc-card-content">
+                        <span class="doc-badge">Document</span>
+                        <h3>Certificate / Award</h3>
+                        <p>Professional documentation</p>
+                        <span class="doc-view"><i class='bx bx-expand-alt'></i> View</span>
+                    </div>
+                </button>
+                <button class="doc-card glass-panel" data-aos="zoom-in" data-aos-delay="600" data-doc="document/photo_7_2026-07-17_08-44-39.jpg" data-caption="Document 7">
+                    <img src="document/photo_7_2026-07-17_08-44-39.jpg" alt="Document 7" loading="lazy">
+                    <div class="doc-card-content">
+                        <span class="doc-badge">Document</span>
+                        <h3>Certificate / Award</h3>
+                        <p>Professional documentation</p>
+                        <span class="doc-view"><i class='bx bx-expand-alt'></i> View</span>
+                    </div>
+                </button>
+                <button class="doc-card glass-panel" data-aos="zoom-in" data-aos-delay="700" data-doc="document/photo_8_2026-07-17_08-44-39.jpg" data-caption="Document 8">
+                    <img src="document/photo_8_2026-07-17_08-44-39.jpg" alt="Document 8" loading="lazy">
+                    <div class="doc-card-content">
+                        <span class="doc-badge">Document</span>
+                        <h3>Certificate / Award</h3>
+                        <p>Professional documentation</p>
+                        <span class="doc-view"><i class='bx bx-expand-alt'></i> View</span>
+                    </div>
+                </button>
+            </div>
+        </section>
+
+        <!-- SAMRI AI -->
+        <section class="ai-section page-section" id="ai-assistant">
+            <h1 class="section-title autoDisplay">Meet <span class="gradient">Samri AI</span></h1>
+            <p class="section-sub">Ask me anything about Samrawit Kebede</p>
+            <div class="ai-chat glass-panel" data-aos="fade-up">
+                <div class="ai-chat-header">
+                    <img src="simg/photo_2026-04-30_00-57-13.jpg" alt="Samri AI">
+                    <div><strong>Samri AI</strong><span>Online — Your personal guide</span></div>
+                </div>
+                <div class="ai-chat-msgs" id="ai-chat-msgs" role="log">
+                    <div class="chat-msg bot">
+                        <img src="simg/photo_2026-04-30_00-57-13.jpg" alt="">
+                        <p>Hello! I'm <strong>Samri AI</strong>. Ask me about Samrawit's skills, education, services, projects, or contact info.</p>
+                    </div>
+                </div>
+                <div class="suggest-btns">
+                    <button class="suggest" data-q="What are Samrawit's skills?">Skills</button>
+                    <button class="suggest" data-q="Tell me about her education">Education</button>
+                    <button class="suggest" data-q="What services does she offer?">Services</button>
+                    <button class="suggest" data-q="Show me her projects">Projects</button>
+                    <button class="suggest" data-q="How can I contact Samrawit?">Contact</button>
+                    <button class="suggest" data-q="Is she available for remote work?">Availability</button>
+                </div>
+                <div class="ai-chat-input">
+                    <input type="text" id="ai-input" placeholder="Ask Samri AI anything..." autocomplete="off">
+                    <button id="ai-send" type="button" aria-label="Send message" title="Send message"><i class='bx bx-send'></i></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="contact-section page-section" id="contact">
+            <h1 class="section-title autoDisplay contact-title">Get In <span class="gradient">Touch</span></h1>
+            <div class="social-box autoBlur">
+                <a href="mailto:samrawitkebedesamrawit@gmail.com"><i class='bx bx-envelope'></i> samrawitkebedesamrawit@gmail.com</a>
+                <a href="https://www.linkedin.com/in/samrawit-kebede-662401277" target="_blank" rel="noopener noreferrer"><i class='bx bxl-linkedin-square'></i> LinkedIn</a>
+                <a href="https://www.youtube.com/@Samri-Tech" target="_blank" rel="noopener noreferrer"><i class='bx bxl-youtube'></i> @Samri-Tech</a>
+                <div class="social-icons">
+                    <a href="https://www.youtube.com/@Samri-Tech" target="_blank" rel="noopener noreferrer" aria-label="Visit YouTube channel" title="Visit YouTube channel"><i class='bx bxl-youtube'></i></a>
+                    <a href="https://www.linkedin.com/in/samrawit-kebede-662401277" target="_blank" rel="noopener noreferrer" aria-label="Visit LinkedIn profile" title="Visit LinkedIn profile"><i class='bx bxl-linkedin-square'></i></a>
+                    <a href="mailto:samrawitkebedesamrawit@gmail.com" aria-label="Send email" title="Send email"><i class='bx bx-envelope'></i></a>
+                </div>
+            </div>
+            <form class="contact-box autoBlur glass-panel" id="contact-form" action="https://formsubmit.co/samrawitkebedesamrawit@gmail.com" method="POST">
+                <input type="hidden" name="_subject" value="New message from Samrawit Portfolio">
+                <input type="hidden" name="_captcha" value="false">
+                <p>Whether you're looking to build a new website, improve your platform, or bring a unique project to life — I'm here to help.</p>
+                <label>Full Name</label>
+                <input name="name" id="contact-name" placeholder="Your Full Name" type="text" required>
+                <label>Email Address</label>
+                <input name="email" id="contact-email" placeholder="your@email.com" type="email" required>
+                <label>Subject</label>
+                <input name="subject" id="contact-subject" placeholder="Project inquiry" type="text" required>
+                <label>Your Message</label>
+                <textarea name="message" id="contact-message" class="input-message" placeholder="Share your thoughts..." rows="4" required></textarea>
+                <button type="submit" id="contact-submit">Send Message <i class='bx bx-mail-send'></i></button>
+                <div id="form-notify" role="alert"></div>
+            </form>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="footer-premium">
+            <div class="footer-cols">
+                <div class="footer-col">
+                    <h3><span class="gradient">Samrawit</span> Kebede</h3>
+                    <p>Full-Stack Software Developer passionate about creating impactful digital experiences.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <a href="#home">Home</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#documents">Documents</a><a href="#contact">Contact</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <a href="#services">Web Development</a><a href="#services">AI Integration</a><a href="#services">UI/UX Design</a><a href="#services">Graphic Design</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Connect</h4>
+                    <a href="mailto:samrawitkebedesamrawit@gmail.com">Email</a>
+                    <a href="https://www.linkedin.com/in/samrawit-kebede-662401277" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <a href="https://www.youtube.com/@Samri-Tech" target="_blank" rel="noopener noreferrer">YouTube</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Samrawit Kebede. All Rights Reserved.</p>
+                <p>Designed and Developed by Samrawit Kebede.</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- CV Modal -->
+    <div class="modal" id="cv-modal">
+        <button class="modal-x" id="modal-close" type="button" aria-label="Close preview" title="Close preview"><i class='bx bx-x'></i></button>
+        <button class="modal-nav modal-prev" id="cv-prev" aria-label="Previous page"><i class='bx bx-chevron-left'></i></button>
+        <button class="modal-nav modal-next" id="cv-next" aria-label="Next page"><i class='bx bx-chevron-right'></i></button>
+        <img src="cvimg/resume-part-1.jpg" alt="CV Fullscreen" id="cv-modal-img">
+        <div class="modal-caption" id="cv-modal-caption">Page 1 of 2</div>
+    </div>
+
+    <!-- Design Lightbox -->
+    <div class="modal design-lightbox" id="design-lightbox" role="dialog" aria-label="Design preview">
+        <button class="modal-x" id="design-lightbox-close" type="button" aria-label="Close preview" title="Close preview"><i class='bx bx-x'></i></button>
+        <figure>
+            <img src="" alt="" id="design-lightbox-img">
+            <figcaption id="design-lightbox-caption"></figcaption>
+        </figure>
+    </div>
+
+    <!-- Document Lightbox -->
+    <div class="modal design-lightbox" id="doc-lightbox" role="dialog" aria-label="Document preview">
+        <button class="modal-x" id="doc-lightbox-close" type="button" aria-label="Close preview" title="Close preview"><i class='bx bx-x'></i></button>
+        <button class="modal-nav modal-prev" id="doc-prev" aria-label="Previous document"><i class='bx bx-chevron-left'></i></button>
+        <button class="modal-nav modal-next" id="doc-next" aria-label="Next document"><i class='bx bx-chevron-right'></i></button>
+        <figure>
+            <img src="" alt="" id="doc-lightbox-img">
+            <figcaption id="doc-lightbox-caption"></figcaption>
+        </figure>
+    </div>
+
+    <!-- AI FAB -->
+    <button class="ai-fab" id="ai-fab" aria-label="Open Samri AI">
+        <img src="simg/photo_2026-04-30_00-57-13.jpg" alt="Samri AI">
+        <span class="fab-ring"></span>
+    </button>
+
+    <!-- AI Floating Popup (desktop) -->
+    <div class="ai-popup" id="ai-popup" role="dialog" aria-label="Samri AI Chat">
+        <div class="ai-popup-header">
+            <img src="simg/photo_2026-04-30_00-57-13.jpg" alt="Samri AI">
+            <div><strong>Samri AI</strong><span>Online — Your personal guide</span></div>
+            <button id="ai-popup-close" aria-label="Close chat"><i class='bx bx-x'></i></button>
+        </div>
+        <div class="ai-popup-messages" id="ai-popup-msgs" role="log"></div>
+        <div class="ai-popup-suggests">
+            <button class="ai-popup-chip suggest" data-q="What are her skills?">Skills</button>
+            <button class="ai-popup-chip suggest" data-q="What projects has she built?">Projects</button>
+            <button class="ai-popup-chip suggest" data-q="How can I hire her?">Hire</button>
+            <button class="ai-popup-chip suggest" data-q="help">Help</button>
+        </div>
+        <div class="ai-popup-input">
+            <input type="text" id="ai-popup-input" placeholder="Ask Samri AI anything..." autocomplete="off">
+            <button id="ai-popup-send" aria-label="Send message"><i class='bx bx-send'></i></button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>AOS.init({ once: true, offset: 60 });</script>
+</body>
+</html>
